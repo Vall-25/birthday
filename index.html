@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <audio id="backgroundMusic" src="assets/music.mp3" loop></audio>
+
+  <section id="opening" class="opening">
+    <div class="opening-card">
+      <div class="gift-icon">🎁</div>
+      <p class="eyebrow">A LITTLE SURPRISE</p>
+      <h1>Something special<br>is waiting for you.</h1>
+      <p class="muted">A little website, made with care.</p>
+      <button id="openGift" class="primary-btn">Open Your Gift ♡</button>
+    </div>
+  </section>
+
+  <main id="siteContent" class="hidden">
+    <header class="topbar">
+      <a class="brand" href="#home">A LITTLE <span>♡</span> GIFT</a>
+      <button id="musicToggle" class="music-btn" type="button">
+        <span>♫</span> <span id="musicLabel">Play music</span>
+      </button>
+    </header>
+
+    <nav class="navigation">
+      <a href="#home">Home</a>
+      <a href="#memories">Memories</a>
+      <a href="#letter">Letter</a>
+      <a href="#celebrate">Celebrate</a>
+      <a href="#games-section">Games</a>
+    </nav>
+
+    <section id="home" class="hero section">
+      <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+      <h1>Happy Birthday<br><span>to someone special</span> ♡</h1>
+      <p class="hero-copy">May your day be filled with warmth, laughter, and beautiful little moments.</p>
+      <a class="primary-btn inline-btn" href="#memories">Explore your surprise ↓</a>
+      <div class="hero-decoration">✦　♡　✧</div>
+    </section>
+
+    <section id="memories" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">A FEW LITTLE MOMENTS</p>
+        <h2>Memories <span>♡</span></h2>
+        <p class="muted">Replace these photos with your favorite memories.</p>
+      </div>
+      <div class="memory-grid">
+        <article class="memory-card tilt">
+          <img src="assets/photo1.jpg" alt="Memory one"
+            onerror="this.src='https://placehold.co/600x750/211a2b/d8bd83?text=Memory+1'">
+          <div class="memory-caption"><span>01</span> A lovely moment</div>
+        </article>
+        <article class="memory-card tilt">
+          <img src="assets/photo2.jpg" alt="Memory two"
+            onerror="this.src='https://placehold.co/600x750/211a2b/d8bd83?text=Memory+2'">
+          <div class="memory-caption"><span>02</span> A day to remember</div>
+        </article>
+        <article class="memory-card tilt">
+          <img src="assets/photo3.jpg" alt="Memory three"
+            onerror="this.src='https://placehold.co/600x750/211a2b/d8bd83?text=Memory+3'">
+          <div class="memory-caption"><span>03</span> Little happiness</div>
+        </article>
+        <article class="memory-card tilt">
+          <img src="assets/photo4.jpg" alt="Memory four"
+            onerror="this.src='https://placehold.co/600x750/211a2b/d8bd83?text=Memory+4'">
+          <div class="memory-caption"><span>04</span> Forever treasured</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="letter" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">WORDS FROM THE HEART</p>
+        <h2>A little <span>letter</span></h2>
+      </div>
+      <article class="letter-card tilt">
+        <div class="letter-mark">♡</div>
+        <p>To someone wonderful,</p>
+        <p>Happy birthday! I hope this new chapter brings you countless reasons to smile, courage to chase your dreams,
+          and peaceful moments when you need them most.</p>
+        <p>Keep being your lovely self. You deserve kindness, joy, and all the good things life has to offer. May today
+          remind you how appreciated you are.</p>
+        <p>With warm wishes,</p>
+        <p class="signature">Someone who cares ♡</p>
+      </article>
+    </section>
+
+    <section id="celebrate" class="section celebrate-section">
+      <div class="section-heading">
+        <p class="eyebrow">MAKE A WISH</p>
+        <h2>Birthday <span>cake</span> 🎂</h2>
+        <p class="muted">Tap the candle to blow it out, then cut your cake.</p>
+      </div>
+      <div class="cake-card">
+        <div id="cake" class="cake" role="button" tabindex="0" aria-label="Birthday cake">
+          <div class="candle">
+            <div id="flame" class="flame"></div>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-layer cake-upper"><span class="icing">♡　♡　♡</span></div>
+          <div class="cake-layer cake-lower"><span class="icing">✦　♡　✦</span></div>
+          <div class="cake-plate"></div>
+        </div>
+        <p id="cakeMessage" class="cake-message">Make a wish, then blow the candle! ✨</p>
+        <button id="blowCandle" class="primary-btn" type="button">Blow the Candle ✨</button>
+        <button id="cutCake" class="secondary-btn hidden" type="button">Cut the Cake 🎂</button>
+        <p id="cutCakeMessage" class="cake-message"></p>
+      </div>
+    </section>
+
+    <section id="chat" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">A TINY CONVERSATION</p>
+        <h2>Choose a <span>message</span></h2>
+      </div>
+      <div class="chat-card">
+        <div id="chatMessages" class="chat-messages">
+          <div class="bubble received">Hi! Pick something you'd like to hear. ♡</div>
+        </div>
+        <div id="chatOptions" class="chat-options">
+          <button data-message="I'm feeling happy!" type="button">I'm feeling happy!</button>
+          <button data-message="Tell me something sweet." type="button">Tell me something sweet.</button>
+          <button data-message="What's my birthday wish?" type="button">What's my birthday wish?</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secret game: initially hidden; no counter or unlock hints -->
+    <section id="games-section" class="section games-section">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE EXTRA</p>
+        <h2>Games <span>♡</span></h2>
+        <button id="unlock-btn" class="secondary-btn game-trigger" type="button">Games</button>
+      </div>
+
+      <div id="gameSection" class="hidden">
+        <div class="game-panel">
+          <h3>Catch My Love ♡</h3>
+          <p class="muted">Catch as many falling hearts as you can!</p>
+          <div class="game-stats">
+            <div>Time: <span id="gameTime">15</span>s</div>
+            <div>Score: <span id="gameScore">0</span></div>
+          </div>
+          <div id="gameBoard" class="game-board">
+            <div id="gameIntro" class="game-intro">
+              <span>♡</span>
+              <p>Collect as many hearts as you can!</p>
+            </div>
+            <img id="player" class="game-player hidden" src="assets/player.png" alt="Player character"
+              draggable="false">
+          </div>
+          <p id="gameResult" class="game-result"></p>
+          <button id="startGame" class="primary-btn" type="button">Start Game</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">Made with care <span>♡</span> just for you.</footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+
+</html>
